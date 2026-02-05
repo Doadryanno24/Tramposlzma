@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Download - Trampo Slz</title>
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&display=swap" rel="stylesheet">
 
     <style>
         * {
@@ -20,25 +20,21 @@
             color: #ffffff;
             display: flex;
             justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            padding: 10px;
         }
 
         .container {
-            text-align: center;
             width: 100%;
-            max-width: 1400px;
+            max-width: 420px;
             display: flex;
             flex-direction: column;
-            justify-content: center;
             align-items: center;
+            padding: 40px 16px;
         }
 
         .logo {
-            font-size: 4rem;
+            font-size: 3.2rem;
             font-weight: 900;
-            margin-bottom: 50px;
+            margin-bottom: 32px;
             letter-spacing: -2px;
         }
 
@@ -48,98 +44,47 @@
 
         .app-card {
             background: #1e1e1e;
-            width: 95%;
-            max-width: 95%;
-            aspect-ratio: 1 / 1;
+            width: 100%;
             border-radius: 32px;
             border: 1px solid #333;
             box-shadow: 0 25px 50px rgba(0,0,0,0.5);
             display: flex;
             flex-direction: column;
-            justify-content: space-around;
             align-items: center;
-            padding: 40px;
-            box-sizing: border-box;
-            gap: 30px;
+            padding: 32px 24px;
+            gap: 24px;
         }
 
         .app-icon {
             background: #FF8C00;
-            width: 40%;
-            min-width: 180px;
-            height: 40%;
-            min-height: 180px;
+            width: 180px;
+            height: 180px;
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
             box-shadow: 0 15px 40px rgba(255, 140, 0, 0.5);
-            transition: transform 0.3s ease;
         }
 
         .app-icon img {
-    width: 75%;
-    height: 75%;
-    object-fit: contain;
-    transform: translateY(19px);
-}
-        }
-
-        .app-icon:hover {
-            transform: scale(1.05);
+            width: 75%;
+            height: 75%;
+            object-fit: contain;
+            transform: translateY(16px);
         }
 
         h1 {
-            font-size: 3rem;
+            font-size: 2.4rem;
             font-weight: 900;
             text-align: center;
-            margin: 0;
             line-height: 1.2;
         }
 
         p {
-            font-size: 1.6rem;
+            font-size: 1.3rem;
             color: #e0e0e0;
             text-align: center;
-            margin: 0 20px;
-            line-height: 1.8;
-        }
-
-        .btn-download {
-            background-color: #FF8C00;
-            color: #ffffff;
-            border: none;
-            width: 70%;
-            max-width: 400px;
-            padding: 30px;
-            font-size: 1.8rem;
-            font-weight: 900;
-            border-radius: 30px;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 15px;
-            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            text-decoration: none;
-            box-shadow: 0 10px 25px rgba(255, 140, 0, 0.6);
-        }
-
-        .btn-download:hover {
-            background-color: #ff9d26;
-            transform: scale(1.07);
-            box-shadow: 0 15px 35px rgba(255, 140, 0, 0.6);
-        }
-
-        .btn-download:active {
-            transform: scale(0.97);
-        }
-
-        footer {
-            margin-top: 60px;
-            font-size: 1rem;
-            color: #777;
-            letter-spacing: 0.5px;
+            line-height: 1.7;
         }
 
         .ma-text {
@@ -147,21 +92,36 @@
             font-weight: 900;
         }
 
-        @media (max-width: 600px) {
-            h1 {
-                font-size: 2.4rem;
-            }
-            p {
-                font-size: 1.3rem;
-            }
-            .btn-download {
-                font-size: 1.5rem;
-                padding: 24px;
-            }
-            .app-icon {
-                width: 50%;
-                height: 50%;
-            }
+        .btn-download {
+            margin-top: 10px;
+            background-color: #FF8C00;
+            color: #ffffff;
+            border: none;
+            width: 100%;
+            max-width: 320px;
+            padding: 20px;
+            font-size: 1.4rem;
+            font-weight: 900;
+            border-radius: 24px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            text-decoration: none;
+            box-shadow: 0 10px 25px rgba(255, 140, 0, 0.6);
+            transition: transform 0.2s ease;
+        }
+
+        .btn-download:active {
+            transform: scale(0.96);
+        }
+
+        footer {
+            margin-top: 32px;
+            font-size: 0.9rem;
+            color: #777;
+            text-align: center;
         }
     </style>
 </head>
@@ -176,27 +136,22 @@
             </div>
 
             <h1>Sua vaga está aqui.</h1>
+
             <p>
-                Conectando trabalhadores e empresas em 
+                Conectando trabalhadores e empresas em
                 <span class="ma-text">São Luís - MA</span>.
                 Baixe o app oficial abaixo.
             </p>
 
-            <a href="tramposlz.apk" id="downloadBtn" class="btn-download" download>
+            <a href="tramposlz.apk" class="btn-download" download>
                 BAIXAR APK
             </a>
         </div>
 
         <footer>
-            <p>&copy; 2026 TRAMPO SLZ • MADE IN MARANHÃO</p>
+            © 2026 TRAMPO SLZ • MADE IN MARANHÃO
         </footer>
     </div>
-
-    <script>
-        document.getElementById('downloadBtn').addEventListener('click', function () {
-            console.log("Iniciando download do app...");
-        });
-    </script>
 
 </body>
 </html>
